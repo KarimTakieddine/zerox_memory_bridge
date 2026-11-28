@@ -1,0 +1,44 @@
+#pragma once
+
+#include <cstdint>
+
+namespace ZeroXBridge
+{
+	enum class MemoryType : uint32_t
+	{
+		UNKNOWN						= 0,
+		INPUT						= 1,
+		ENTITY_SECTION				= 2,
+		IMPLEMENTATION_DEFINED_0	= 3,
+		IMPLEMENTATION_DEFINED_1	= 4,
+		IMPLEMENTATION_DEFINED_2	= 5,
+		IMPLEMENTATION_DEFINED_3	= 6,
+		IMPLEMENTATION_DEFINED_4	= 7,
+		IMPLEMENTATION_DEFINED_5	= 8,
+		IMPLEMENTATION_DEFINED_6	= 9,
+		IMPLEMENTATION_DEFINED_7	= 10,
+		IMPLEMENTATION_DEFINED_8	= 11,
+		IMPLEMENTATION_DEFINED_9	= 12,
+		IMPLEMENTATION_DEFINED_10	= 13,
+		IMPLEMENTATION_DEFINED_11	= 14,
+		IMPLEMENTATION_DEFINED_12	= 15,
+		IMPLEMENTATION_DEFINED_13	= 16,
+		IMPLEMENTATION_DEFINED_14	= 17,
+		IMPLEMENTATION_DEFINED_15	= 18,
+		LAST						= IMPLEMENTATION_DEFINED_15
+	};
+
+	enum class MemoryFlags : uint32_t
+	{
+		NONE = 0,
+		// TBC...
+	};
+
+	struct alignas(16) MemoryHeader
+	{
+		uint32_t count	{ 0 };
+		MemoryType type	{ MemoryType::UNKNOWN };
+		uint32_t size	{ 0 };
+		uint32_t flags	{ 0 };
+	};
+}
