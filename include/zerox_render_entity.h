@@ -14,4 +14,11 @@ namespace ZeroXBridge
 		uint64_t layer{ 0 };
 		uint64_t flags{ 0 };
 	};
+
+	struct alignas(16) RenderEntity2D
+	{
+		Material material;
+		Transform2D transform;
+		uint64_t layer{ 0 };
+	};
 }
