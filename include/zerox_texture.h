@@ -1,29 +1,26 @@
 #pragma once
 
-#include <cstdint>
+#include "zerox_types.h"
 
 namespace ZeroXBridge
 {
-	enum class TextureWrapMode : uint8_t
+	enum class TextureWrapMode : u8
 	{
-		UNKNOWN			= 0,
-		REPEAT			= 1,
-		CLAMP_TO_EDGE	= 2,
-		CLAMP_TO_BORDER	= 3
+		REPEAT			= 0,
+		CLAMP_TO_EDGE	= 1,
+		CLAMP_TO_BORDER	= 2
 	};
 
-	enum class TextureFilter : uint8_t
+	enum class TextureFilter : u8
     {
-        UNKNOWN = 0,
-        NEAREST = 1,
-        LINEAR  = 2
+        NEAREST = 0,
+        LINEAR  = 1
     };
 
-	enum class TextureFormat : unsigned
+	enum class TextureFormat : u8
 	{
-		UNKNOWN = 0,
-		RGB		= 1,
-		RGBA	= 2
+		RGB		= 0,
+		RGBA	= 1
 	};
 
 	struct Texture
