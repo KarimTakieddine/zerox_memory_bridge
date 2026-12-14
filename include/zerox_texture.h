@@ -27,10 +27,10 @@ namespace ZeroXBridge
 	{
 		uint32_t width				{ 0 };
 		uint32_t height				{ 0 };
-		TextureFormat format		{ TextureFormat::UNKNOWN };
-		TextureWrapMode wrapModeS	{ TextureWrapMode::UNKNOWN };
-		TextureWrapMode wrapModeT	{ TextureWrapMode::UNKNOWN };
-		TextureFilter minFilter		{ TextureFilter::UNKNOWN };
-		TextureFilter magFilter		{ TextureFilter::UNKNOWN };
+		TextureFormat format		{ TextureFormat::RGB };
+		TextureWrapMode wrapModeS	{ TextureWrapMode::REPEAT };
+		TextureWrapMode wrapModeT	{ TextureWrapMode::REPEAT };
+		TextureFilter minFilter		{ TextureFilter::NEAREST };
+		TextureFilter magFilter		{ TextureFilter::NEAREST };
 	};
 }
