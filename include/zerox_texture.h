@@ -25,8 +25,8 @@ namespace ZeroXBridge
 
 	struct Texture
 	{
-		uint32_t width				{ 0 };
-		uint32_t height				{ 0 };
+		u32 width					{ 0 };
+		u32 height					{ 0 };
 		TextureFormat format		{ TextureFormat::RGB };
 		TextureWrapMode wrapModeS	{ TextureWrapMode::REPEAT };
 		TextureWrapMode wrapModeT	{ TextureWrapMode::REPEAT };
