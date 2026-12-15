@@ -1,10 +1,10 @@
 #pragma once
 
-#include <cstdint>
+#include "zerox_types.h"
 
 namespace ZeroXBridge
 {
-	enum class MemoryType : uint32_t
+	enum class MemoryType : u32
 	{
 		UNKNOWN						= 0,
 		INPUT						= 1,
@@ -41,7 +41,7 @@ namespace ZeroXBridge
 		LAST						= IMPLEMENTATION_DEFINED_27
 	};
 
-	enum class MemoryFlags : uint32_t
+	enum class MemoryFlags : u32
 	{
 		NONE = 0,
 		// TBC...
@@ -49,9 +49,9 @@ namespace ZeroXBridge
 
 	struct alignas(16) MemoryHeader
 	{
-		uint32_t count	{ 0 };
+		u32 count		{ 0 };
 		MemoryType type	{ MemoryType::UNKNOWN };
-		uint32_t size	{ 0 };
-		uint32_t flags	{ 0 };
+		u32 size		{ 0 };
+		u32 flags		{ 0 };
 	};
 }
