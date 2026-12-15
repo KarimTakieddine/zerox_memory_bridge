@@ -11,7 +11,7 @@ namespace ZeroXBridge
 
     typedef usize (*GetFileSizeProc)(const char*);
     typedef bool (*ReadFileProc)(const char*, char*, usize);
-    typedef bool (*SubmitRenderCommandProc)(EngineHandle, const Command* command, usize count);
+    typedef bool (*SubmitRenderCommandProc)(EngineHandle, const Command*, usize);
     typedef void (*AllocateAudioProc)(EngineHandle, const char*, const AudioSound*);
     typedef void (*PlayAudioProc)(EngineHandle, size_t);
 
