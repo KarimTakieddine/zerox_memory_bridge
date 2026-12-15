@@ -22,7 +22,7 @@ namespace ZeroXBridge
 		LAST = SHUTDOWN_RENDERER
 	};
 
-	struct EngineCommand
+	struct Command
 	{
 		std::vector<std::byte> paramData;
 		CommandType type{ CommandType::ALLOCATE_RENDER_BATCH };
@@ -30,6 +30,6 @@ namespace ZeroXBridge
 
 	struct CommandBuffer
 	{
-		std::vector<EngineCommand> commands;
+		std::vector<Command> commands;
 	};
 }
